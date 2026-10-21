@@ -10,10 +10,10 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.hobbylobbydiscounts.com"
-const SITE_NAME = "Hobby Lobby Discounts"
+const SITE_NAME = "Hobby Lobby Christmas Discounts"
 const TITLE = "The Hobby Lobby Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on fall and harvest decor, Halloween decor, autumn florals and wreaths, and costumes and party supplies. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden Hobby Lobby discounts this Christmas — on trees and ornaments, holiday lights, gift wrap, and craft supplies. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -22,15 +22,14 @@ export const metadata: Metadata = {
   applicationName: SITE_NAME,
   keywords: [
     "Hobby Lobby discount code",
-    "Hobby Lobby promo code",
-    "Hobby Lobby discounts",
-    "Hobby Lobby coupons",
-    "Hobby Lobby Halloween discounts",
-    "Hobby Lobby fall decor deals",
-    "fall and harvest decor deals",
-    "Halloween decor deals",
-    "autumn florals and wreath deals",
-    "Halloween costume and party supply deals",
+    "Hobby Lobby coupon",
+    "Hobby Lobby Christmas sale",
+    "Hobby Lobby holiday discounts",
+    "Hobby Lobby Christmas trees",
+    "Hobby Lobby ornaments",
+    "Hobby Lobby gift wrap",
+    "Hobby Lobby yarn deals",
+    "Hobby Lobby Christmas decor",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -60,9 +59,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-image.png",
-        width: 1536,
+        width: 1024,
         height: 1024,
-        alt: "Small pumpkins and a gourd, a grapevine wreath with autumn maple leaves and berry picks, a white ceramic ghost figurine, a black cat Halloween decoration, an orange trick-or-treat pail, and party tableware arranged on a vivid orange-red and dark brown background",
+        alt: "Christmas craft flat-lay of a small decorated tree, glass ornaments, gift wrap with ribbon spools, yarn balls with knitting needles, and string lights on a warm orange background",
       },
     ],
   },
