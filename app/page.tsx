@@ -1,9 +1,9 @@
-import HobbyLobbyRewardLander from "@/components/hobby-lobby-lander"
+import HobbyLobbyLander from "@/components/target-lander"
 
 export default function Home() {
   return (
     <main>
-      <HobbyLobbyRewardLander />
+      <HobbyLobbyLander />
     </main>
   )
 }
