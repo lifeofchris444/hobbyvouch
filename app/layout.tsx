@@ -10,32 +10,17 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.hobbylobbydiscounts.com"
-const SITE_NAME = "Hobby Lobby $500 Gift Card"
-const TITLE = "Hobby Lobby Gift Card"
+const SITE_NAME = "Hobby Lobby Discounts"
+const TITLE = "Hobby Lobby Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Follow the steps below to receive your $500 gift card. Complete each step to qualify. Verification is required before your $500 gift card is issued."
+  "Discover how shoppers are unlocking hidden discounts on crafts, art supplies, home decor, floral, fabric, frames and more."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: [
-    "Hobby Lobby $500 gift card",
-    "Hobby Lobby gift card",
-    "Hobby Lobby promo code",
-    "Hobby Lobby deals",
-    "Hobby Lobby $500 gift card program",
-    "Hobby Lobby holiday savings",
-    "crafts",
-    "art supplies",
-    "home decor",
-    "floral",
-    "fabric",
-    "frames",
-    "ribbon",
-    "holiday shopping deals",
-  ],
+  keywords: ["Hobby Lobby discounts", "Hobby Lobby deals", "Hobby Lobby discount program", "Hobby Lobby savings", "crafts", "art supplies", "home decor", "floral", "fabric", "frames", "ribbon", "shopping deals"],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
@@ -61,20 +46,11 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: SITE_NAME,
     locale: "en_US",
-    images: [
-      {
-        url: "/images/hobby-lobby-gift-card.png",
-        width: 1168,
-        height: 880,
-        alt: "Hobby Lobby $500 gift card with an orange ribbon and bow",
-      },
-    ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/images/hobby-lobby-gift-card.png"],
   },
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
